@@ -9,5 +9,37 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-073518-15BC-GarberTamariMaximumBooleanAntichains",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Garber et al. ask in the first sentence of Question 6.2 which Catalan order describes the Boolean antichains of maximum cardinality in $T_{n+1}$. For every $n\\ge 1$, show that the largest cardinality is $n$ and that the poset of these antichains, ordered by inclusion of their generated lower sets, is order-isomorphic to $T_n$.\n\nDetermine the comparison with the other two Catalan families. Show that this poset is order-isomorphic to the noncrossing partitions of $[n]=\\{1,\\ldots,n\\}$ under refinement exactly when $n\\le 2$, and is order-isomorphic to the Dyck paths of semilength $n$ under pointwise prefix height exactly when $n\\le 2$. Show also that it is order-isomorphic for every $n\\ge 1$ to the Dyck paths of semilength $n$ with the Tamari order transported through Mathlib’s fixed-size bijection between Dyck words and binary trees. A prefix height is the number of up-steps minus the number of down-steps in that prefix.",
+          "title": "The order of maximum Boolean antichains in the Tamari lattice",
+          "value": "The question asks how the maximum families compare by their generated lower sets. The Catalan enumeration in §5.4 provides the cardinality of this poset."
+        },
+        "zh": {
+          "statement": "Garber 等人在问题 6.2 的首句中问，$T_{n+1}$ 中最大基数布尔反链的偏序对应哪一种卡特兰偏序。证明对每个 $n\\ge 1$，布尔反链的最大基数为 $n$，且这些反链按其生成的下集的包含关系构成的偏序与 $T_n$ 序同构。\n\n进一步确定另外两种卡特兰对象的比较结果。证明该偏序与 $[n]=\\{1,\\ldots,n\\}$ 上按细化排列的非交叉划分序同构，当且仅当 $n\\le 2$。对半长度为 $n$ 的 Dyck 路径，逐个比较同长度前缀的高度，所得偏序与这些反链的偏序同构，也当且仅当 $n\\le 2$。若改用沿 Mathlib 中固定大小的 Dyck 词与二叉树的双射搬运得到的塔马里序，则对每个 $n\\ge 1$ 都有序同构。前缀高度是该前缀中上步数减去下步数。",
+          "title": "塔马里格中最大基数布尔反链的偏序",
+          "value": "问题刻画最大基数布尔反链按生成下集排列时的偏序。原文第 5.4 节给出了这一偏序的卡特兰数计数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Julien Garber",
+          "Lina S. Goltermann",
+          "Daniel Horiatakis",
+          "Dennis König",
+          "Tal Gottesman"
+        ],
+        "locator": "§6 (Perspectives), Question 6.2, first sentence, printed p. 22 and PDF p. 22.",
+        "path": "README.md",
+        "prior_credit": "The paper proves the upper bound and counts the maximum families in §5.4. The TrureTuring team proves the order identification, the two exact comparison thresholds and the comparison with transported Tamari order in the fixed Lean declaration.",
+        "revision": "6bbf48572cc3ed524be70e361381a4e1fb6c3465",
+        "sha256": "88ce79bc79970b135c37c31c95f1641015ff1d13dafc5c0d8723b1f88f94512f"
+      },
+      "state": "preparing",
+      "target_digest": "43ee1dc4d505fd36cdc3d8f2d3b989b2053312694e8922b5cf9e7b1aa8a0e448"
+    }
+  }
 }
