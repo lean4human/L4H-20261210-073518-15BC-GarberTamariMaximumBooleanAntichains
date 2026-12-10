@@ -24,6 +24,30 @@
           "value": "问题刻画最大基数布尔反链按生成下集排列时的偏序。原文第 5.4 节给出了这一偏序的卡特兰数计数。"
         }
       },
+      "review": {
+        "boundary_cases": "The target starts at n=1. The two restricted comparisons hold at n=1 and n=2 and first fail at n=3. Empty subset meets are top and the empty Dyck prefix has height zero.",
+        "correspondence": {
+          "conclusion": "The cardinality n is greatest and attained. The order agrees with the Tamari order in rank n and its transport to paths, and agrees with refinement and height dominance exactly at n ≤ 2.",
+          "correspondence": "The decoded English text equals the frozen manuscript and Chinese has the same scopes, direction and thresholds. The exact clauses below anchor each assumption and all five conclusions to the frozen target.",
+          "definitions": "The tree convention follows §5 and (5.a), the Boolean predicate follows (2.a), and the family order follows the inclusion of order ideals in §6. The remaining comparands are noncrossing refinement and the two specified Dyck path orders.",
+          "hypotheses": "The sole numerical hypothesis is n ≥ 1. The ambient objects use rank n+1, while the compared Catalan families have parameter n.",
+          "reviewer": "site-review-co-4L4XzHCZ-LnAii5BWxUQuPH_EVAoCeuxpUPABlXQ",
+          "scope": "The first sentence covers the three Catalan comparands and leaves the Dyck ordering implicit. The registration makes both Dyck conventions explicit. The next sentence concerns arbitrary lattices and is an independent question.",
+          "source_statement": "Question 6.2, first sentence and its lead-in, printed and PDF page 22, ask for the order on the largest Boolean antichains in the Tamari lattice."
+        },
+        "dependencies": "The frozen target imports Mathlib. The separately prepared proof uses the fixed TrureTuring theorem and local transport lemmas. Pinned elaboration and paper-proof verification are handled by the service and CI.",
+        "domains": "Positive integer n, Boolean subsets of T_{n+1}, right-rotation trees in T_n, noncrossing partitions of [n], and Dyck words of semilength n.",
+        "evidence": {
+          "audit_sha256": "c47fd8a1d54eea348119556ba3c0642fdc168a1f73d7a4e14eaa1a0f7f9574c7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2797653d2fe8834f99062453adf39fd61b29d7880b808e5eea00f7ddf57955da"
+        },
+        "nonvacuity": "The Catalan enumeration in Theorem 5.4.4 supplies a family at the upper bound, and IsGreatest explicitly includes attainment. Each target comparand is inhabited at each admitted rank.",
+        "preparer": "site-publication-6bbf48572cc3ed524be70e361381a4e1fb6c3465",
+        "reviewer": "site-review-co-4L4XzHCZ-LnAii5BWxUQuPH_EVAoCeuxpUPABlXQ",
+        "source_sha256": "88ce79bc79970b135c37c31c95f1641015ff1d13dafc5c0d8723b1f88f94512f",
+        "target_digest": "43ee1dc4d505fd36cdc3d8f2d3b989b2053312694e8922b5cf9e7b1aa8a0e448"
+      },
       "source": {
         "authors": [
           "Julien Garber",
@@ -38,7 +62,7 @@
         "revision": "6bbf48572cc3ed524be70e361381a4e1fb6c3465",
         "sha256": "88ce79bc79970b135c37c31c95f1641015ff1d13dafc5c0d8723b1f88f94512f"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "43ee1dc4d505fd36cdc3d8f2d3b989b2053312694e8922b5cf9e7b1aa8a0e448"
     }
   }
