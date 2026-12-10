@@ -25,9 +25,11 @@ private theorem garberTamariLE_iff {m : ℕ} (a b : GarberTrees m) :
       | root x y z => exact hroot x y z
       | left t _ ih => exact hleft t ih
       | right t _ ih => exact hright t ih
-    induction h with
-    | refl => exact hrefl _
-    | tail _ hstep ih => exact htrans ih (step hstep)
+    have reach {x y : FullTree} (hxy : RotationReach x y) : r x y := by
+      induction hxy with
+      | refl => exact hrefl _
+      | tail _ hstep ih => exact htrans ih (step hstep)
+    exact reach h
 
 private theorem garberBooleanFamily_iff {α : Type*} [CompleteLattice α] (C : Set α) :
     garberIsBooleanFamily (fun x y : α => x ≤ y) C ↔ IsBooleanFamily C := by
